@@ -1,0 +1,185 @@
+/* General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fb;
+    color: #172033;
+    line-height: 1.6;
+}
+
+/* Header */
+
+header {
+    background-color: #172033;
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h2 {
+    font-size: 26px;
+}
+
+/* Navigation */
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #66a3ff;
+    text-decoration: underline;
+}
+
+nav a:focus-visible {
+    outline: 3px solid yellow;
+    outline-offset: 4px;
+}
+
+/* Skip Link */
+
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 10px;
+    background: white;
+    padding: 10px;
+}
+
+.skip-link:focus {
+    top: 10px;
+}
+
+/* Hero Section */
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background-color: #e4ebff;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* Button */
+
+.btn {
+    display: inline-block;
+    background-color: #2457d6;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.btn:hover {
+    background-color: #173e9f;
+}
+
+/* Content Sections */
+
+.content {
+    padding: 50px 8%;
+}
+
+.content h1,
+.content h2 {
+    margin-bottom: 20px;
+}
+
+.content p {
+    margin-bottom: 15px;
+}
+
+/* Project Cards */
+
+.project-card {
+    background-color: white;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 10px;
+    border: 1px solid #d8dfeb;
+}
+
+.project-card h2 {
+    color: #2457d6;
+}
+
+/* Footer */
+
+footer {
+    background-color: #172033;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Contact */
+
+address {
+    font-style: normal;
+}
+
+address a {
+    color: #173e9f;
+}
+
+/* Keyboard Focus */
+
+a:focus-visible {
+    outline: 3px solid #e39b22;
+    outline-offset: 4px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .content {
+        padding: 30px 5%;
+    }
+
+}
